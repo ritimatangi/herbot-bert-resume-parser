@@ -1,0 +1,136 @@
+{
+  "ml": [
+    "machine learning",
+    "deep learning",
+    "supervised learning",
+    "unsupervised learning",
+    "neural networks",
+    "random forest",
+    "gradient boosting",
+    "xgboost",
+    "regression",
+    "classification"
+  ],
+  "python": [
+    "python",
+    "flask",
+    "django",
+    "fastapi",
+    "pandas",
+    "numpy",
+    "scipy",
+    "matplotlib",
+    "seaborn"
+  ],
+  "nlp": [
+    "natural language processing",
+    "bert",
+    "spacy",
+    "nltk",
+    "text mining",
+    "text classification",
+    "named entity recognition",
+    "sentiment analysis",
+    "transformers",
+    "huggingface"
+  ],
+  "data science": [
+    "machine learning",
+    "statistics",
+    "data analysis",
+    "pandas",
+    "scikit-learn",
+    "data visualization",
+    "data wrangling",
+    "feature engineering"
+  ],
+  "web development": [
+    "html",
+    "css",
+    "javascript",
+    "react",
+    "angular",
+    "vue",
+    "node.js",
+    "express",
+    "next.js"
+  ],
+  "cloud": [
+    "aws",
+    "azure",
+    "gcp",
+    "google cloud",
+    "amazon web services",
+    "cloud computing",
+    "serverless",
+    "lambda"
+  ],
+  "devops": [
+    "docker",
+    "kubernetes",
+    "ci/cd",
+    "jenkins",
+    "terraform",
+    "ansible",
+    "github actions",
+    "gitlab ci"
+  ],
+  "database": [
+    "sql",
+    "mysql",
+    "postgresql",
+    "mongodb",
+    "redis",
+    "cassandra",
+    "sqlite",
+    "dynamodb",
+    "firebase"
+  ],
+  "java": [
+    "java",
+    "spring",
+    "spring boot",
+    "hibernate",
+    "maven",
+    "gradle",
+    "jpa"
+  ],
+  "mobile": [
+    "android",
+    "ios",
+    "flutter",
+    "react native",
+    "swift",
+    "kotlin",
+    "dart"
+  ],
+  "data engineering": [
+    "spark",
+    "hadoop",
+    "kafka",
+    "airflow",
+    "etl",
+    "data pipeline",
+    "hive",
+    "presto"
+  ],
+  "deep learning": [
+    "neural networks",
+    "cnn",
+    "rnn",
+    "lstm",
+    "gan",
+    "transformer",
+    "pytorch",
+    "tensorflow",
+    "keras"
+  ],
+  "ai": [
+    "artificial intelligence",
+    "machine learning",
+    "deep learning",
+    "computer vision",
+    "natural language processing",
+    "reinforcement learning"
+  ]
+}
